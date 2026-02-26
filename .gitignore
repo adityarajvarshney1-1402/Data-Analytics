@@ -1,0 +1,17 @@
+# Personal documents
+*.pdf
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large data files
+*.csv
+
+# Python
+__pycache__/
+*.pyc
